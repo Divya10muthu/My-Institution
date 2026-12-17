@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bright Path Training Institute</title>
+<style>
+  :root { --bg:#f5f8fc; --text:#14213d; --brand:#1f4ea8; --mark:#ffd23f; --card:#fff; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#101828; --text:#e8eefc; --brand:#2f62bd; --card:#1b2740; color-scheme:dark; }
+  }
+  * { box-sizing:border-box; margin:0; }
+  body { font-family:Verdana, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  nav, header, section, footer { padding:24px max(20px, calc((100% - 800px) / 2)); }
+  nav { display:flex; flex-wrap:wrap; gap:20px; }
+  nav strong { margin-right:auto; }
+  a { color:inherit; }
+  header { background:var(--brand); color:#fff; padding-top:64px; padding-bottom:64px; }
+  h1 { font-size:2.2rem; line-height:1.25; margin-bottom:12px; }
+  h2 { margin-bottom:12px; }
+  .button { display:inline-block; margin-top:20px; padding:12px 22px; background:var(--mark); color:#14213d; border-radius:6px; text-decoration:none; font-weight:bold; }
+  .courses { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:16px; }
+  .courses div { background:var(--card); padding:18px; border-left:6px solid var(--mark); }
+</style>
+</head>
+<body>
+  <nav>
+    <strong>Bright Path</strong>
+    <a href="#courses">Courses</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Learn computer skills, step by step</h1>
+    <p>Beginner-friendly classes with practice in every lesson.</p>
+    <a class="button" href="#contact">Contact us</a>
+  </header>
+
+  <section id="courses">
+    <h2>Courses</h2>
+    <div class="courses">
+      <div><h3>Web design</h3><p>Build pages with HTML and CSS.</p></div>
+      <div><h3>WordPress</h3><p>Create and manage a website.</p></div>
+      <div><h3>Office skills</h3><p>Documents, sheets and slides.</p></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About us</h2>
+    <p>We teach in small batches so every student gets time to practise and ask questions.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+  </section>
+
+  <footer>Bright Path Training Institute</footer>
+</body>
+</html>

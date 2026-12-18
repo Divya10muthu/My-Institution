@@ -3,57 +3,97 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bright Path Training Institute</title>
+<title>Bright Path Training Institute: Learn Websites and CMS</title>
 <style>
-  :root { --bg:#f5f8fc; --text:#14213d; --brand:#1f4ea8; --mark:#ffd23f; --card:#fff; color-scheme:light; }
+  :root { --bg:#f5f8fc; --text:#14213d; --brand:#1f4ea8; --mark:#ffd23f; --card:#ffffff; --muted:#4a5772; color-scheme:light; }
   @media (prefers-color-scheme: dark) {
-    :root { --bg:#101828; --text:#e8eefc; --brand:#2f62bd; --card:#1b2740; color-scheme:dark; }
+    :root { --bg:#101828; --text:#e8eefc; --brand:#2f62bd; --card:#1b2740; --muted:#aab6d3; color-scheme:dark; }
   }
   * { box-sizing:border-box; margin:0; }
-  body { font-family:Verdana, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
-  nav, header, section, footer { padding:24px max(20px, calc((100% - 800px) / 2)); }
-  nav { display:flex; flex-wrap:wrap; gap:20px; }
+  html { scroll-behavior:smooth; }
+  body { font-family:Verdana, Geneva, sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+  nav, header, section, footer { padding:28px max(20px, calc((100% - 860px) / 2)); }
+  nav { display:flex; flex-wrap:wrap; gap:8px 20px; }
   nav strong { margin-right:auto; }
   a { color:inherit; }
   header { background:var(--brand); color:#fff; padding-top:64px; padding-bottom:64px; }
-  h1 { font-size:2.2rem; line-height:1.25; margin-bottom:12px; }
-  h2 { margin-bottom:12px; }
+  h1 { font-size:2.1rem; line-height:1.25; margin-bottom:12px; }
+  h2 { margin-bottom:6px; }
+  h3 { margin-bottom:4px; }
+  .lead { color:var(--muted); margin-bottom:16px; }
+  header .lead { color:#e3ebfa; }
   .button { display:inline-block; margin-top:20px; padding:12px 22px; background:var(--mark); color:#14213d; border-radius:6px; text-decoration:none; font-weight:bold; }
-  .courses { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:16px; }
-  .courses div { background:var(--card); padding:18px; border-left:6px solid var(--mark); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:16px; }
+  .grid > div { background:var(--card); padding:18px; border-left:6px solid var(--mark); }
+  ol.modules { list-style:none; padding:0; counter-reset:m; }
+  ol.modules li { counter-increment:m; background:var(--card); padding:14px 16px 14px 56px; margin-bottom:10px; position:relative; }
+  ol.modules li::before { content:counter(m); position:absolute; left:14px; top:12px; width:28px; height:28px; border-radius:50%; background:var(--brand); color:#fff; text-align:center; line-height:28px; font-weight:bold; }
+  .wide { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; background:var(--card); }
+  th, td { text-align:left; padding:10px 14px; border-bottom:1px solid var(--bg); }
+  th { background:var(--brand); color:#fff; }
+  .note { font-size:.9rem; color:var(--muted); margin-top:10px; }
+  footer { text-align:center; color:var(--muted); }
 </style>
 </head>
 <body>
   <nav>
     <strong>Bright Path</strong>
-    <a href="#courses">Courses</a>
-    <a href="#about">About</a>
+    <a href="#students">Who it is for</a>
+    <a href="#course">Course</a>
+    <a href="#fees">Fees and timings</a>
     <a href="#contact">Contact</a>
   </nav>
 
   <header>
-    <h1>Learn computer skills, step by step</h1>
-    <p>Beginner-friendly classes with practice in every lesson.</p>
-    <a class="button" href="#contact">Contact us</a>
+    <h1>Learn how technology works and build your own website with a CMS</h1>
+    <p class="lead">Small batches, hands-on classes and a real website to publish at the end.</p>
+    <a class="button" href="#contact">Book a free demo class</a>
   </header>
 
-  <section id="courses">
-    <h2>Courses</h2>
-    <div class="courses">
-      <div><h3>Web design</h3><p>Build pages with HTML and CSS.</p></div>
-      <div><h3>WordPress</h3><p>Create and manage a website.</p></div>
-      <div><h3>Office skills</h3><p>Documents, sheets and slides.</p></div>
+  <section id="students">
+    <h2>Who this course is for</h2>
+    <p class="lead">No coding experience needed. We start from the basics.</p>
+    <div class="grid">
+      <div><h3>School students</h3><p>Classes 9 to 12 who want to understand technology and make their first website.</p></div>
+      <div><h3>Graduates</h3><p>Build a portfolio and a practical skill that helps in job and freelance work.</p></div>
+      <div><h3>Small business owners</h3><p>Learn to create and manage your own business website without depending on others.</p></div>
     </div>
   </section>
 
-  <section id="about">
-    <h2>About us</h2>
-    <p>We teach in small batches so every student gets time to practise and ask questions.</p>
+  <section id="course">
+    <h2>What you will learn</h2>
+    <p class="lead">Six modules, from the basics to a live website.</p>
+    <ol class="modules">
+      <li><h3>Technology basics</h3>How the internet, servers, domains and hosting work.</li>
+      <li><h3>HTML and CSS</h3>Build a simple page by hand.</li>
+      <li><h3>Understanding a CMS</h3>What a CMS is, and how WordPress and Fibenis differ.</li>
+      <li><h3>Custom website with a CMS</h3>Install it, pick a theme, add pages, forms and plugins.</li>
+      <li><h3>Going live</h3>Hosting, domain name, SSL and backups.</li>
+      <li><h3>Final project</h3>Each student builds and publishes a website, ideally for a real small business.</li>
+    </ol>
+  </section>
+
+  <section id="fees">
+    <h2>Fees, timings and place</h2>
+    <p class="lead">Sample details. Please confirm the latest batch dates with us.</p>
+    <!-- EDIT: change the fees, timings and place below to your real details -->
+    <div class="wide">
+      <table>
+        <tr><th>Batch</th><th>Duration</th><th>Timings</th><th>Mode</th><th>Fee</th></tr>
+        <tr><td>Weekend batch</td><td>6 weeks</td><td>Sat and Sun, 10:00 AM to 12:00 PM</td><td>In person</td><td>₹4,500</td></tr>
+        <tr><td>Evening batch</td><td>6 weeks</td><td>Mon to Fri, 6:30 PM to 7:30 PM</td><td>Online</td><td>₹4,000</td></tr>
+        <tr><td>Business owners</td><td>3 weekends</td><td>Sunday, 3:00 PM to 6:00 PM</td><td>In person</td><td>₹3,500</td></tr>
+      </table>
+    </div>
+    <p class="note">Each batch has a maximum of 10 students so everyone gets personal attention. Location: Coimbatore, Tamil Nadu (full address shared after enquiry).</p>
   </section>
 
   <section id="contact">
-    <h2>Contact</h2>
+    <h2>Contact us</h2>
     <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+    <p>Phone or WhatsApp: <a href="tel:+910000000000">+91 00000 00000</a></p>
+    <a class="button" href="mailto:hello@example.com?subject=Demo%20class%20enquiry">Send an enquiry</a>
   </section>
 
   <footer>Bright Path Training Institute</footer>
